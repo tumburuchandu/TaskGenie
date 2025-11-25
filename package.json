@@ -3,10 +3,12 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/tumburuchandu/TaskGenie.git",
+  "homepage": "https://github.com/tumburuchandu/TaskGenie/",
   "scripts": {
     "dev": "vite",
-    "deploy": "gh-pages -d dist",gi
+    "build": "vite build",
+    "deploy": "gh-pages -d dist",
+    "predeploy": "npm run build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
